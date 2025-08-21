@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mini to do list</title>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            background-color:#c4b7a6;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            height:500px;
+            font-size: 20px;
+            margin: 30px; 
+            
+        }
+        .mini-container{
+            background-color:#dac292;
+            padding: 20px 30px;
+            border-radius: 10px;
+            width: 500px; 
+        }
+        h2{
+            text-align: center;
+            margin-bottom: 10px;
+        }
+        .input-list{
+            display: flex;
+            flex-direction: column;
+            margin-bottom:20px;
+        }
+        .input-list input[type="text"],input[type="password"],input[type="email"]{
+            padding: 8px;
+            border: 1px solid black;
+            outline: none;
+            border-radius: 10px;
+        }
+        .input-list button{
+            padding: 10px 15px;
+        }
+        .gender{
+            margin-bottom: 10px;
+        }
+        .gender input{
+            margin-right: 5px;
+        }
+        button{
+            padding: 14px;
+        
+            background-color: #b9936c;
+            color: white;
+            border: none;
+            border-radius: 7px;
+            font-size: 15px;
+            width: 150px;
+            display: block;
+            margin: 0 auto; 
+
+        }
+        button:hover{
+            background-color: aqua;
+        }
+        ul{
+            list-style-type: none;
+        }
+        li{
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            background:#e6e2d3;
+            padding: 10px;
+            border-radius: 10px;
+            border: 1px solid black;
+        }
+        li:hover{
+            background-color:aqua;
+        }
+    </style>
+</head>
+<body>
+    <div class="mini-container">
+    <h2>mini to do list</h2>
+    <div class="input-list">
+    <label for="text">full name</label>
+     <input type="text"id="text"placeholder="type your name">
+     <label for="password">password</label>
+     <input type="password"id="password"placeholder="type your password">
+     <label for="email">email</label>
+     <input type="email"id="email"placeholder="type your emaile">
+    <div class="gender"> 
+     <input type="radio"id="click"value="female" name="gender">
+     <label for="click">female</label>
+      <input type="radio"id="click"value="male"name="gender">
+     <label for="text">male</label>
+    </div>
+    <div> 
+        <button>add</button>
+    </div>
+    </div>
+    <ul>
+        <li><input type="checkbox">mango</li>
+        <li><input type="checkbox">banana</li>
+        <li><input type="checkbox">apple</li>
+    </ul>
+    </div>
+</body>
+</html>
